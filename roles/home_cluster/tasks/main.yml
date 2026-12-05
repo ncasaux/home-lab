@@ -56,8 +56,8 @@
   ansible.builtin.import_tasks: music-assistant.yml
 
 - name: Install Kube Prometheus Stack
-  tags: kube_prometheus_stack
-  ansible.builtin.import_tasks: kube_prometheus_stack.yml
+  tags: kube-prometheus-stack
+  ansible.builtin.import_tasks: kube-prometheus-stack.yml
 
 - name: Configure Grafana and import dashboards
   tags: grafana
