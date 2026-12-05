@@ -98,6 +98,10 @@ Raspberry Pi 4 Model B Rev 1.2 with:
 - [Music Assistant](https://www.music-assistant.io/) for music library management
 - [Wyoming Vosk](https://github.com/rhasspy/wyoming-vosk) for speech to text
 - [Wyoming Piper](https://github.com/rhasspy/wyoming-piper) for text to speech
+- [Mosquitto](https://mosquitto.org/) for MQTT broker
+- [Zigbee2MQTT](https://www.zigbee2mqtt.io/) for Zigbee devices
+- [OpenThread Border Router](https://openthread.io/guides/border-router) for Thread network
+- [Matter Server](https://github.com/matter-js/matterjs-server) for Matter devices
 - [Kube Prometheus Stack](https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack) for monitoring
 - [Portainer](https://www.portainer.io/) for monitoring
 
