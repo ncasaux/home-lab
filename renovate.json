@@ -88,6 +88,16 @@
       "depNameTemplate": "argoproj/argo-helm",
       "datasourceTemplate": "github-releases",
       "extractVersionTemplate": "^argo-cd-(?<version>.*)$"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^roles/home_cluster/tasks/home-assistant\\.yml$/"
+      ],
+      "matchStrings": [
+        "repoURL:\\s*(?<registryUrl>\\S+)\\n\\s*chart:\\s*(?<depName>\\S+)\\n\\s*targetRevision:\\s*(?<currentValue>\\S+)"
+      ],
+      "datasourceTemplate": "helm"
     }
   ],
   "customDatasources": {

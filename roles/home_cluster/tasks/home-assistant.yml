@@ -51,7 +51,7 @@
         source:
           repoURL: http://pajikos.github.io/home-assistant-helm-chart
           chart: home-assistant
-          targetRevision: '*'
+          targetRevision: 0.3.95
           helm:
             valuesObject:
               hostNetwork: true
