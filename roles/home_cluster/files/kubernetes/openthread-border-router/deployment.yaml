@@ -19,8 +19,8 @@ spec:
         kubernetes.io/hostname: rpi-cm4-4
       containers:
         - name: openthread-border-router
-          image: openthread/border-router:latest #TODO no fixed version
-          imagePullPolicy: Always #TODO no fixed version
+          image: openthread/border-router:v2026.12.0
+          imagePullPolicy: IfNotPresent
           resources:
             requests:
               memory: "256Mi"
