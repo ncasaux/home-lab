@@ -41,6 +41,11 @@
       "groupName": "portainer",
       "minimumReleaseAge": "3 days",
       "automerge": false
+    },
+    {
+      "description": "These registries/datasources don't expose release dates, so the age check can never pass",
+      "matchPackageNames": ["lscr.io/**", "ghcr.io/**", "k3s"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ],
   "kubernetes": {
