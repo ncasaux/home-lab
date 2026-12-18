@@ -36,10 +36,16 @@
       "allowedVersions": "<3"
     },
     {
-      "description": "Upgrade Portainer server (Helm chart) and gateway agent together, manually, so versions stay matched",
+      "description": "Upgrade Portainer server (Helm chart) and gateway agent together in one auto-merged PR, so versions stay matched",
       "matchPackageNames": ["portainer", "portainer/agent"],
       "groupName": "portainer",
       "minimumReleaseAge": "3 days",
+      "automerge": true
+    },
+    {
+      "description": "Never auto-merge a major Portainer chart bump (e.g. a future 3.x server)",
+      "matchPackageNames": ["portainer"],
+      "matchUpdateTypes": ["major"],
       "automerge": false
     },
     {
