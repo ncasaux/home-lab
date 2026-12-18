@@ -49,9 +49,9 @@
       "automerge": false
     },
     {
-      "description": "These registries/datasources don't expose release dates, so the age check can never pass",
+      "description": "These registries/datasources don't expose release dates, so skip the release-age wait",
       "matchPackageNames": ["lscr.io/**", "ghcr.io/**", "k3s"],
-      "minimumReleaseAgeBehaviour": "timestamp-optional"
+      "minimumReleaseAge": null
     }
   ],
   "kubernetes": {
