@@ -50,7 +50,7 @@
         source:
           repoURL: https://bdclark.github.io/helm-charts
           chart: mosquitto
-          targetRevision: '*'
+          targetRevision: 0.7.0
           helm:
             valuesObject:
               nodeSelector:

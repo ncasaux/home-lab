@@ -34,6 +34,13 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["portainer/agent"],
       "allowedVersions": "<3"
+    },
+    {
+      "description": "Upgrade Portainer server (Helm chart) and gateway agent together, manually, so versions stay matched",
+      "matchPackageNames": ["portainer", "portainer/agent"],
+      "groupName": "portainer",
+      "minimumReleaseAge": "3 days",
+      "automerge": false
     }
   ],
   "kubernetes": {
@@ -98,7 +105,7 @@
     {
       "customType": "regex",
       "managerFilePatterns": [
-        "/^roles/home_cluster/tasks/home-assistant\\.yml$/"
+        "/^roles/home_cluster/tasks/[^/]+\\.yml$/"
       ],
       "matchStrings": [
         "repoURL:\\s*(?<registryUrl>\\S+)\\n\\s*chart:\\s*(?<depName>\\S+)\\n\\s*targetRevision:\\s*(?<currentValue>\\S+)"

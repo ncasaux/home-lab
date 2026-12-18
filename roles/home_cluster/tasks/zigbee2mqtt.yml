@@ -50,7 +50,7 @@
         source:
           repoURL: https://charts.zigbee2mqtt.io
           chart: zigbee2mqtt
-          targetRevision: '*'
+          targetRevision: 2.14.4
           helm:
             valuesObject:
               statefulset:

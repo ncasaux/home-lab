@@ -50,7 +50,7 @@
         source:
           repoURL: https://portainer.github.io/k8s/
           chart: portainer
-          targetRevision: '*'
+          targetRevision: 245.6.0
           helm:
             valuesObject:
               nodeSelector:
