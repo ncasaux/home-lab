@@ -75,10 +75,6 @@
                         - sensor
                   logger:
                     default: info
-                    logs:
-                      zigpy.ota: debug
-                      zigpy.ota.provider: debug
-                      zigpy.ota.image: debug
               persistence:
                 enabled: true
                 storageClass: nfs-client
