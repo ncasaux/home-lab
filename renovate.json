@@ -49,9 +49,9 @@
       "automerge": false
     },
     {
-      "description": "These registries/datasources don't expose release dates, so skip the release-age wait",
+      "description": "These registries/datasources don't expose release dates, so the age check can never pass. Keep minimumReleaseAge set (not null): its renovate/stability-days status is what triggers GitHub auto-merge. Causes harmless 'no releaseTimestamp' warnings on the dashboard.",
       "matchPackageNames": ["lscr.io/**", "ghcr.io/**", "k3s"],
-      "minimumReleaseAge": null
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ],
   "kubernetes": {
