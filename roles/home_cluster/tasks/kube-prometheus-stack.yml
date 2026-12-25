@@ -104,7 +104,7 @@
         source:
           repoURL: https://prometheus-community.github.io/helm-charts
           chart: kube-prometheus-stack
-          targetRevision: 96.9.2
+          targetRevision: 96.9.3
           helm:
             valuesObject:
               prometheus:
