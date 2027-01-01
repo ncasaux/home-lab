@@ -48,7 +48,10 @@ Therefore, there are 4 Ansible roles to manage them.
 
 ## Repository layout
 ```
+├─📁 .github
+│ └─📁 workflows          # GitHub Actions workflows to deploy each component
 ├─📝 inventory.yml        # Ansible inventory file
+├─📝 requirements.yml     # Ansible roles and collections dependencies
 ├─📝 home-gateway.yml     # Playbook for the home gateway
 ├─📝 home-cluster.yml     # Playbook for the home cluster
 ├─📝 home-nas.yml         # Playbook for the home NAS
