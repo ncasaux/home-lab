@@ -71,6 +71,7 @@ Raspberry Pi 4 Model B Rev 1.2 with:
   - GeeekPi Aluminum Case for Raspberry Pi 4 with Fan
 
 ### Software
+- [Docker](https://www.docker.com/) for containers
 - [AdGuard](https://adguard.com/) for DNS
 - [HAProxy](https://www.haproxy.org/) for reverse proxy
 - [Certbot](https://certbot.eff.org/) for certificates renewal
@@ -90,6 +91,9 @@ Raspberry Pi 4 Model B Rev 1.2 with:
 ### Software
 - [K3s](https://k3s.io/) for Kubernetes containers orchestration
 - [Helm](https://helm.sh/) for Kubernetes package management, with [Helm diff Plugin](https://github.com/databus23/helm-diff)
+- [Git](https://git-scm.com/) for Helm diff Plugin installation
+- [pip](https://pip.pypa.io/) for Python dependencies of Ansible Kubernetes modules
+- [NFS](https://linux-nfs.org/) server and client for shared storage
 - [Argo CD](https://argo-cd.readthedocs.io/en/stable/) for continuous delivery
 - [NFS Subdir External Provisioner](https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner) for NFS
 - [Duplicati](https://duplicati.com/) for backups
@@ -101,7 +105,7 @@ Raspberry Pi 4 Model B Rev 1.2 with:
 - [Zigbee2MQTT](https://www.zigbee2mqtt.io/) for Zigbee devices
 - [OpenThread Border Router](https://openthread.io/guides/border-router) for Thread network
 - [Matter Server](https://github.com/matter-js/matterjs-server) for Matter devices
-- [Kube Prometheus Stack](https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack) for monitoring
+- [Kube Prometheus Stack](https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack) for monitoring, with [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/) and [Node Exporter](https://github.com/prometheus/node_exporter)
 - [Portainer](https://www.portainer.io/) for monitoring
 
 ## Home NAS
@@ -122,4 +126,6 @@ Raspberry Pi 3 Model B Plus Rev 1.3 with:
 
 ### Software
   - [Github Actions Self-hosted runner](https://docs.github.com/en/actions/concepts/runners/self-hosted-runners)
+  - [Ansible](https://www.ansible.com/) for automation
+  - [sshpass](https://sourceforge.net/projects/sshpass/) for SSH password authentication
   - [Node Exporter](https://github.com/prometheus/node_exporter) for monitoring
