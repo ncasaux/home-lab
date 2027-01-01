@@ -74,7 +74,6 @@ Raspberry Pi 4 Model B Rev 1.2 with:
 - [AdGuard](https://adguard.com/) for DNS
 - [HAProxy](https://www.haproxy.org/) for reverse proxy
 - [Certbot](https://certbot.eff.org/) for certificates renewal
-- [Prometheus](https://prometheus.io/) for monitoring
 - [Node Exporter](https://github.com/prometheus/node_exporter) for monitoring
 - [cAdvisor](https://github.com/google/cadvisor) for monitoring
 - [Portainer Agent](https://github.com/portainer/agent) for monitoring
@@ -114,7 +113,6 @@ Raspberry Pi 5 Model B Rev 1.0 8Gb with:
 
 ### Software
 - [Open Media Vault](https://www.openmediavault.org) for NAS solution
-- [Prometheus](https://prometheus.io/) for monitoring
 - [Node Exporter](https://github.com/prometheus/node_exporter) for monitoring
 
 ## Home Runner
@@ -124,3 +122,4 @@ Raspberry Pi 3 Model B Plus Rev 1.3 with:
 
 ### Software
   - [Github Actions Self-hosted runner](https://docs.github.com/en/actions/concepts/runners/self-hosted-runners)
+  - [Node Exporter](https://github.com/prometheus/node_exporter) for monitoring
