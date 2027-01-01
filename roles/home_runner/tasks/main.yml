@@ -24,3 +24,8 @@
   ansible.builtin.package:
     name: sshpass
     state: present
+
+- name: Install Node Exporter
+  tags: nodeexporter
+  ansible.builtin.import_role:
+    name: prometheus.prometheus.node_exporter

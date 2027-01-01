@@ -54,7 +54,7 @@
   tags: cadvisor
   ansible.builtin.import_tasks: install_cadvisor.yml
 
-- name: Install Prometheus
+- name: Remove Prometheus
   tags: prometheus
   ansible.builtin.import_tasks: install_prometheus.yml
 

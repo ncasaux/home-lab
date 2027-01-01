@@ -13,12 +13,29 @@
   ansible.builtin.import_role:
     name: prometheus.prometheus.node_exporter
 
-- name: Install Prometheus
-  vars:
-    prometheus_scrape_configs:
-      - job_name: 'node-exporter'
-        scrape_interval: 15s
-        static_configs:
-          - targets: ["{{ hostvars['rpi5'].ansible_host }}:9100"]
-  ansible.builtin.import_role:
-    name: prometheus.prometheus.prometheus
+# Prometheus has moved to the cluster (kube-prometheus-stack), which now scrapes
+# this host's Node Exporter. These tasks remove the old local instance.
+- name: Stop and disable Prometheus service
+  become: true
+  ansible.builtin.systemd_service:
+    name: prometheus
+    state: stopped
+    enabled: false
+  failed_when: false
+
+- name: Remove Prometheus files
+  become: true
+  ansible.builtin.file:
+    path: "{{ item }}"
+    state: absent
+  loop:
+    - /etc/systemd/system/prometheus.service
+    - /usr/local/bin/prometheus
+    - /usr/local/bin/promtool
+    - /etc/prometheus
+    - /var/lib/prometheus
+
+- name: Reload systemd
+  become: true
+  ansible.builtin.systemd_service:
+    daemon_reload: true
