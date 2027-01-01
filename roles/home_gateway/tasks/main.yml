@@ -21,12 +21,6 @@
   ansible.builtin.import_role:
     name: geerlingguy.docker
 
-- name: Install Ansible
-  become: true
-  tags: ansible
-  ansible.builtin.import_role:
-    name: geerlingguy.ansible
-
 - name: Creates a cron job to prune Docker resources
   ansible.builtin.cron:
     name: docker system prune
