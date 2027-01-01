@@ -134,14 +134,21 @@
                     - job_name: node-exporter
                       scrape_interval: 15s
                       static_configs:
-                        - targets:
-                            - "{{ hostvars['rpi3'].ansible_host }}:9100"
-                            - "{{ hostvars['rpi4'].ansible_host }}:9100"
-                            - "{{ hostvars['rpi5'].ansible_host }}:9100"
+                        - targets: ["{{ hostvars['rpi3'].ansible_host }}:9100"]
+                          labels:
+                            instance: rpi3
+                        - targets: ["{{ hostvars['rpi4'].ansible_host }}:9100"]
+                          labels:
+                            instance: rpi4
+                        - targets: ["{{ hostvars['rpi5'].ansible_host }}:9100"]
+                          labels:
+                            instance: rpi5
                     - job_name: cadvisor
                       scrape_interval: 15s
                       static_configs:
                         - targets: ["{{ hostvars['rpi4'].ansible_host }}:8080"]
+                          labels:
+                            instance: rpi4
                   volumeMounts:
                     - name: home-assistant-prometheus-token
                       mountPath: /etc/home-assistant-prometheus-token
@@ -153,6 +160,13 @@
                         items:
                           - key: token
                             path: token
+              prometheus-node-exporter:
+                prometheus:
+                  monitor:
+                    relabelings:
+                      - sourceLabels: [__meta_kubernetes_pod_node_name]
+                        targetLabel: instance
+                        action: replace
               alertmanager:
                 enabled: false
               grafana:
